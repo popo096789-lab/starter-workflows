@@ -1,4 +1,9 @@
-<p align="center">
+[lints.markdown-spell]
+kind = "markdown-spell"
+personal_dictionary = """
+aNewWord
+AnotherNewWord
+"""<p align="center">
   <img src="https://avatars0.githubusercontent.com/u/44036562?s=100&v=4"/> 
 </p>
 
